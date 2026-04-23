@@ -1,4 +1,4 @@
-# Hi, I'm Rivo
+# Hi, I'm Rivo Link
 
 Software developer building practical applications, tools, and AI-related projects.
 
