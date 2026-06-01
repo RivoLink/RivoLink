@@ -8,6 +8,6 @@ Software developer building practical applications, tools, and AI-related projec
 - **JavaScript** · Frontend, Electron apps, and interactive interfaces  
 
 ## Featured projects
-- [leaf](https://github.com/RivoLink/leaf) · A Rust-based terminal Markdown viewer with a modern UX
-- [opencc](https://github.com/RivoLink/opencc) · An online code playground for writing, compiling, and exploring code  
-- [aiagent-gui](https://github.com/RivoLink/aiagent-gui) · A desktop AI assistant for writing, code generation, and everyday developer workflows  
+- [leaf](https://github.com/RivoLink/leaf) · a Rust-based terminal Markdown viewer with a modern UX
+- [opencc](https://github.com/RivoLink/opencc) · an online code playground for writing, compiling, and exploring code  
+- [aiagent-gui](https://github.com/RivoLink/aiagent-gui) · a desktop AI assistant for writing, code generation, and everyday developer workflows  
